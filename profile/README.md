@@ -28,12 +28,15 @@ More tools:
 ### Books
 
 <p>
+  <a href="https://leanpub.com/laravel-rust-in-practice"><img src="assets/laravel-rust-book.png" alt="Laravel Rust in Practice" width="170"></a>
+  &nbsp;
   <a href="https://leanpub.com/rust-for-laravel-developers"><img src="assets/rust-book.png" alt="Rust for Laravel Developers" width="170"></a>
   &nbsp;
   <a href="https://leanpub.com/loco-for-laravel-developers"><img src="assets/loco-book.png" alt="Loco for Laravel Developers" width="170"></a>
 </p>
 
-Companion code: [rust-for-laravel-devs](https://github.com/axvilab/rust-for-laravel-devs) ·
+Companion code: [laravel-rust-in-practice](https://github.com/axvilab/laravel-rust-in-practice) ·
+[rust-for-laravel-devs](https://github.com/axvilab/rust-for-laravel-devs) ·
 [loco-for-laravel-devs](https://github.com/axvilab/loco-for-laravel-devs)
 
 Everything else: [axvi.dev](https://axvi.dev)
