@@ -1,4 +1,7 @@
-## AxViLab
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="AxViLab: open-source tools and books for Laravel and Laravel Rust" width="100%">
+</picture>
 
 Open-source tools and books for Laravel and Laravel Rust, by [Vitaly Ax](https://github.com/axvidev).
 Documentation and articles: **[axvi.dev](https://axvi.dev)**
