@@ -65,3 +65,12 @@ Each one has its own page on [axvi.dev/packages](https://axvi.dev/packages).
 Companion code: [laravel-rust-in-practice](https://github.com/axvilab/laravel-rust-in-practice) ·
 [rust-for-laravel-devs](https://github.com/axvilab/rust-for-laravel-devs) ·
 [loco-for-laravel-devs](https://github.com/axvilab/loco-for-laravel-devs)
+
+### Find me
+
+[![axvi.dev](badges/axvi-dev.svg)](https://axvi.dev)
+[![X](badges/x.svg)](https://x.com/AxviDev)
+[![LinkedIn](badges/linkedin.svg)](https://www.linkedin.com/in/axvi/)
+[![Reddit](badges/reddit.svg)](https://www.reddit.com/user/axvidev/)
+[![Mastodon](badges/mastodon.svg)](https://mastodon.social/@AxviDev)
+[![Leanpub](badges/leanpub.svg)](https://leanpub.com/u/axvi)
