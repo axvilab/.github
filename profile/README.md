@@ -34,6 +34,7 @@ Each one has its own page on [axvi.dev/packages](https://axvi.dev/packages).
 
 **For Laravel Rust**
 
+- [**laravel-duckdb**](https://github.com/axvilab/laravel-duckdb-rs): DuckDB next to your app's database for reports, full-text search and vectors.
 - [**laravel-nestedset**](https://github.com/axvilab/laravel-nestedset-rs): Trees in one table: categories, menus, comments. A whole branch is one query.
 - [**laravel-comments**](https://github.com/axvilab/laravel-comments-rs): Threaded replies, moderation and reactions for any model, without N+1 queries.
 - [**laravel-mailing-list**](https://github.com/axvilab/laravel-mailing-list-rs): Newsletters from your own app: double opt-in, campaigns, one-click unsubscribe.
