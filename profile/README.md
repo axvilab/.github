@@ -12,7 +12,7 @@ Documentation and articles: **[axvi.dev](https://axvi.dev)**
   <tr>
     <td width="33%" valign="top">
       <a href="https://axvi.dev/projects/navis"><img src="assets/navis.png" alt="Navis"></a>
-      <br><b><a href="https://axvi.dev/projects/navis">Navis</a></b> · <a href="https://github.com/axvilab/navis-rs">code</a>
+      <br><b><a href="https://axvi.dev/projects/navis">Navis</a></b> · <a href="https://navis.axvi.dev">demo</a> · <a href="https://github.com/axvilab/navis-rs">code</a>
       <br>An admin panel for Laravel Rust, made from your models: tables, forms, filters, dashboards and actions. Nothing to build on the front end.
     </td>
     <td width="33%" valign="top">
@@ -41,6 +41,10 @@ Each one has its own page on [axvi.dev/packages](https://axvi.dev/packages).
 - [**laravel-template-engine**](https://github.com/axvilab/laravel-template-engine-rs): Emails, documents and notifications that your team edits without a deploy.
 - [**laravel-idempotency**](https://github.com/axvilab/laravel-idempotency-rs): The same POST sent twice runs once, the second request gets the first answer.
 - [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance-rs): Maintenance mode kept in the database, so every server sees it.
+
+**For Navis**
+
+- [**navis-duckdb**](https://github.com/axvilab/navis-rs/tree/main/navis-duckdb): Tables of the panel over DuckDB, with search, filters and totals.
 
 **For Laravel on PHP**
 
